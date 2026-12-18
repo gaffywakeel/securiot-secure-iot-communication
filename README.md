@@ -37,3 +37,6 @@ Open a terminal in this folder.
 ## Scope
 Research prototype: pre-shared device keys, no forward secrecy or key rotation, measured over loopback with
 simulated devices. Use TLS 1.3 or DTLS where a standard protocol is available.
+
+
+Note: the `results/` folder contains sample benchmark output from a previous run. Regenerate it with `python benchmark.py`.
