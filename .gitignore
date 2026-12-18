@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---- Not for publication: AI-assistant files, write-ups, secrets, editor/OS cruft ----
+CLAUDE.md
+AGENTS.md
+.claude/
+*.docx
+*.pptx
+*.pdf
+*.zip
+*Study*Guide*
+*backup before edits*
+~$*
+.env
+.env.*
+!.env.example
+kaggle.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,47 @@
+[
+  {
+    "scenario": "Eavesdropping (passive sniffing of sensor data)",
+    "baseline": "ATTACK SUCCEEDED",
+    "secure": "BLOCKED"
+  },
+  {
+    "scenario": "Message tampering (modify reading in transit)",
+    "baseline": "ATTACK SUCCEEDED",
+    "secure": "BLOCKED"
+  },
+  {
+    "scenario": "Replay attack (re-send captured message)",
+    "baseline": "ATTACK SUCCEEDED",
+    "secure": "BLOCKED"
+  },
+  {
+    "scenario": "Device impersonation (unregistered / wrong key)",
+    "baseline": "ATTACK SUCCEEDED",
+    "secure": "BLOCKED"
+  },
+  {
+    "scenario": "Unauthenticated data injection (no handshake)",
+    "baseline": "ATTACK SUCCEEDED",
+    "secure": "BLOCKED"
+  },
+  {
+    "scenario": "Forged server (fake auth_ok from MITM)",
+    "baseline": "N/A (no server authentication)",
+    "secure": "BLOCKED"
+  },
+  {
+    "scenario": "Expired / idle session reuse",
+    "baseline": "N/A (no sessions)",
+    "secure": "BLOCKED"
+  },
+  {
+    "scenario": "Credential brute force (lockout)",
+    "baseline": "N/A (unlimited guesses)",
+    "secure": "BLOCKED"
+  },
+  {
+    "scenario": "Revoked device reconnects",
+    "baseline": "N/A (no revocation)",
+    "secure": "BLOCKED"
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.9",
+  "runs": 5,
+  "handshake_ms": {
+    "secure_mean": 2.777814499993383,
+    "secure_p95": 3.889699999945151,
+    "baseline_mean": 1.0657480000077157,
+    "baseline_p95": 1.7789999999422434
+  },
+  "message_rtt_ms": {
+    "secure_mean": 0.24104049999812105,
+    "secure_p95": 0.36139999997431005,
+    "baseline_mean": 0.14527275000227746,
+    "baseline_p95": 0.194400000054884,
+    "overhead_ms": 0.09576774999584359
+  },
+  "crypto_micro": [
+    {
+      "payload_bytes": 32,
+      "encrypt_us": 3.5243000000567313,
+      "decrypt_us": 3.7534666666185026
+    },
+    {
+      "payload_bytes": 128,
+      "encrypt_us": 3.511199999972329,
+      "decrypt_us": 4.369933333312778
+    },
+    {
+      "payload_bytes": 512,
+      "encrypt_us": 4.0950333333663975,
+      "decrypt_us": 4.494966666622228
+    },
+    {
+      "payload_bytes": 1024,
+      "encrypt_us": 3.7419666666664853,
+      "decrypt_us": 4.425866666679212
+    },
+    {
+      "payload_bytes": 4096,
+      "encrypt_us": 5.244133333311159,
+      "decrypt_us": 5.910366666739718
+    }
+  ],
+  "hmac_us": 7.105333333280821,
+  "wire_overhead": [
+    {
+      "app_payload_chars": 16,
+      "baseline_bytes": 66,
+      "secure_bytes": 109
+    },
+    {
+      "app_payload_chars": 64,
+      "baseline_bytes": 114,
+      "secure_bytes": 173
+    },
+    {
+      "app_payload_chars": 256,
+      "baseline_bytes": 306,
+      "secure_bytes": 429
+    },
+    {
+      "app_payload_chars": 1024,
+      "baseline_bytes": 1074,
+      "secure_bytes": 1453
+    }
+  ],
+  "throughput_msgs_per_s": {
+    "devices": [
+      1,
+      5,
+      10,
+      25,
+      50
+    ],
+    "secure": [
+      4145.761169217959,
+      2265.11113189332,
+      2731.16135961407,
+      2835.54850440177,
+      2510.8656879546643
+    ],
+    "baseline": [
+      6784.558595754189,
+      5140.087361943171,
+      4832.412032770932,
+      5270.401714198839,
+      5228.965178451323
+    ],
+    "secure_sd": [
+      281.8106061976789,
+      745.2605419470541,
+      333.03442027721906,
+      154.7409046421331,
+      108.79070589964378
+    ],
+    "baseline_sd": [
+      112.25727841229629,
+      1185.6662521377755,
+      1211.6256884269903,
+      351.32061007921067,
+      205.36926121900075
+    ]
+  }
+}
